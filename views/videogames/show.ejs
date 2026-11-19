@@ -13,22 +13,10 @@
 
   <br><br>
 <h2>Reviews</h2>
-<!-- Temporarily disabled user check -->
-<!-- <% if (user) { %> -->
-  <form id="add-review-form" method="POST" action="/videogames/<%= videogame._id %>/reviews">
-    <label class="label">Review:</label>
-    <textarea name="content"></textarea>
-    <label class="label">Rating:</label>
-    <select name="rating">
-      <option value="1">1</option>
-      <option value="2">2</option>
-      <option value="3">3</option>
-      <option value="4">4</option>
-      <option value="5">5</option>
-    </select>
-    <input type="submit" value="Add Review">
-  </form>
-<!-- <% } %> -->
+<!-- Reviews are disabled in this browse-only demo (login is off, so the
+     review form below is replaced with a note). To re-enable reviews, restore
+     the Google login in server.js and routes/index.js. -->
+<p><em>Reviews are disabled in this demo.</em></p>
 
 <% if (videogame.reviews.length) { %>
   <table>

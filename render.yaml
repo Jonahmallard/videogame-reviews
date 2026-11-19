@@ -1,0 +1,15 @@
+# Render Blueprint for the videogame-reviews mock demo (free tier).
+# Browse-only demo: the database and Google login are disabled in the code,
+# so no database is needed. The only env var is SECRET (express-session
+# requires one at startup) — set it to any random string in the dashboard.
+# PORT is set automatically by Render.
+services:
+  - type: web
+    name: videogame-reviews
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: SECRET
+        sync: false
