@@ -41,7 +41,7 @@ Express, Mongoose, MongoDB, EJS, Passport (Google OAuth), JavaScript, Node.js
 
    The app runs on port 3000 (or `$PORT`).
 
-To re-enable Google login and reviews, uncomment the database and Passport setup in `server.js` and the Google routes in `routes/index.js`, then add `DATABASE_URL`, `GOOGLE_CLIENT_ID`, `GOOGLE_SECRET`, and `GOOGLE_CALLBACK` to your `.env` file.
+To re-enable Google login and reviews, uncomment the database and Passport setup in `server.js` and the `passport` require plus the Google routes in `routes/index.js`, then add `DATABASE_URL`, `GOOGLE_CLIENT_ID`, `GOOGLE_SECRET`, and `GOOGLE_CALLBACK` to your `.env` file. Note the games controller (`controllers/videogames.js`) still runs on mock data, so adding or editing games won't save until its database calls are restored too — the reviews controller already uses the real model.
 
 ## Planning
 
