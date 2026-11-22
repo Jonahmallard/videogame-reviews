@@ -50,3 +50,8 @@ Trello board with the project's planning: https://trello.com/b/Acy45NUL/sei-proj
 ## Next Steps
 
 - Add the functionality to edit a review.
+
+## Screenshots
+
+![Game library](screenshots/video-game-collector.png)
+![Writing a review](screenshots/video-game-review.png)
